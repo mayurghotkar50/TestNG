@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="classes" name="Suite">
+  <test thread-count="5" parallel="classes" name="Test">
+    <classes>
+      <class name="com.testNG1.ParallelTestingChromeTest"/>
+      <class name="com.testNG1.Selenium1"/>
+      <class name="com.testNG1.dependency"/>
+      <class name="com.testNG1.DataProExcel"/>
+      <class name="com.testNG1.Priority"/>
+      <class name="com.testNG1.WithSuite"/>
+      <class name="com.testNG1.Para1"/>
+      <class name="com.testNG1.Para2"/>
+      <class name="com.testNG1.New"/>
+      <class name="com.testNG1.Dataprovider"/>
+      <class name="com.testNG1.Ex1"/>
+      <class name="com.testNG1.ParallelTestingEdgeTest"/>
+      <class name="com.testNG1.DataExcelAssign"/>
+      <class name="com.testNG1.Grouping"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

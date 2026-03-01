@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="2" passed="2">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Surefire suite" duration-ms="16890" started-at="2026-02-25T19:24:44 IST" finished-at="2026-02-25T19:25:01 IST">
+    <groups>
+    </groups>
+    <test name="Surefire test" duration-ms="16890" started-at="2026-02-25T19:24:44 IST" finished-at="2026-02-25T19:25:01 IST">
+      <class name="com.testNG1.ParallelTestingEdgeTest">
+        <test-method status="PASS" signature="chrome()[pri:0, instance:com.testNG1.ParallelTestingEdgeTest@6c49835d]" name="chrome" duration-ms="8015" started-at="2026-02-25T19:24:53 IST" finished-at="2026-02-25T19:25:01 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- chrome -->
+      </class> <!-- com.testNG1.ParallelTestingEdgeTest -->
+      <class name="com.testNG1.ParallelTestingChromeTest">
+        <test-method status="PASS" signature="chrome()[pri:0, instance:com.testNG1.ParallelTestingChromeTest@5a8806ef]" name="chrome" duration-ms="8793" started-at="2026-02-25T19:24:44 IST" finished-at="2026-02-25T19:24:53 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- chrome -->
+      </class> <!-- com.testNG1.ParallelTestingChromeTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

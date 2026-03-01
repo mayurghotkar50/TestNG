@@ -1,0 +1,2 @@
+Why we use Action
+we use action to automate the action which is performby end user
